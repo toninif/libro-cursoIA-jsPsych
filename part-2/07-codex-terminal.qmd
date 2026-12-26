@@ -76,9 +76,15 @@ Además, cada plan tiene un **límite de uso**, que es la cantidad máxima de tr
 ::: {.callout-note}
 ## Si no tenés acceso a Codex
 
-Las actividades obligatorias del libro se pueden hacer sin pagar. Las que usan Codex traen una alternativa sin agente, marcada como **Sin acceso a Codex**, en la que hacés a mano lo que le pedirías al agente y aplicás la misma verificación. Lo central del curso es aprender a especificar, revisar y verificar, y eso se puede practicar igual.
+Las actividades obligatorias del libro se pueden hacer sin pagar. Las que usan Codex traen alternativas gratuitas.
 
-En ese caso leé este capítulo sin instalar nada, porque los siguientes usan sus ideas, y hacé la alternativa del desafío. Y antes de contratar un plan, fijate qué incluye hoy, porque estas condiciones cambian seguido.
+1. **Sin Codex, en un chat.** Hacés el mismo pedido en un chat del navegador y pasás vos el resultado a tus archivos. Lo explicamos en [Los mismos pedidos en un chat](#sec-chat).
+
+2. **Sin Codex, a mano.** Hacés vos el cambio con un editor, sin IA.
+
+Las dos llevan la misma verificación. Lo central del curso es aprender a especificar, revisar y verificar, y eso se practica igual.
+
+En ese caso leé este capítulo sin instalar nada, porque los siguientes usan sus ideas, y hacé una de las alternativas del desafío. Y antes de contratar un plan, fijate qué incluye hoy, porque estas condiciones cambian seguido.
 :::
 
 ## El comando de instalación
@@ -457,6 +463,66 @@ Codex se cierra y vuelve a aparecer el indicador de PowerShell. Podés comprobar
 
 La próxima vez que ejecutes `codex` en esta carpeta, arranca una sesión nueva. Como vimos en el capítulo anterior, el agente no se va a acordar de la conversación anterior, pero sí va a encontrar `saludo.txt`, porque quedó guardado.
 
+## Los mismos pedidos en un chat {#sec-chat}
+
+Si no tenés Codex en la terminal, podés hacer los pedidos del libro en un chat gratuito desde el navegador, como ChatGPT, Claude o Gemini. El pedido se escribe igual. Lo que cambia es quién lee y quién modifica los archivos, porque el chat no ve tu carpeta.
+
+| Paso | Con Codex | En un chat |
+|:---|:---|:---|
+| Leer los archivos | Los abre el agente. | Pegás vos el contenido. |
+| Ver el cambio | Aparece con `+` y `-`. | Lo leés en la respuesta. |
+| Aprobar | Elegís **Yes, proceed**. | Lo copiás a tu archivo y guardás. |
+| Permisos | Los configurás con `/permissions`. | No hacen falta. |
+| Verificar | Con tus propias herramientas. | Con tus propias herramientas. |
+
+: El mismo pedido con Codex y en un chat {#tbl-codex-chat}
+
+Esta plantilla sirve para casi todas las actividades.
+
+```text
+No tenés acceso a mi carpeta, así que te pego los archivos que necesitás.
+
+[pegá aquí el pedido del libro]
+
+Mostrame en un bloque de código solo las líneas que agregás
+o reemplazás, y decime entre qué líneas van. No cambies nada más.
+
+Contenido de [nombre del archivo]:
+[pegá aquí el archivo completo]
+```
+
+::: {.callout-note}
+## Actividad guiada
+
+1. Si el archivo ya existe, guardá una copia de respaldo.
+
+2. Abrí un chat nuevo. Conviene usar uno por tarea, así no se mezclan versiones viejas de tus archivos.
+
+3. Completá la plantilla y mandala.
+
+4. Leé la respuesta entera antes de copiar nada. Es el momento equivalente a la aprobación de Codex.
+
+5. Copiá las líneas con el botón de copiar del bloque de código, pegalas en tu archivo y guardalo.
+
+6. Hacé la verificación de la actividad.
+:::
+
+Podés probarlo con la tarea de `saludo.txt`. Pedile el contenido del archivo, guardalo vos con el Bloc de notas dentro de `instrucciones` y verificalo con `dir` y `Get-Content`. Para la tarea de inspección, pegá la salida de `dir` y pedile que la describa.
+
+::: {.callout-warning}
+## Lo que hay que cuidar en un chat
+
+1. Si el chat dice que modificó tu archivo, no es así. Solo escribió un texto, y el archivo cambia cuando vos lo guardás.
+
+2. Si te devuelve el archivo completo, puede haber cambiado o salteado líneas sin avisarte. Comparalo con tu copia de respaldo, como vamos a hacer en el capítulo sobre revisión.
+
+3. No pegues datos de participantes. Es la misma regla que con un agente, y el servicio puede guardar la conversación o usarla para mejorar sus modelos, según la configuración de tu cuenta.
+:::
+
+En los capítulos que siguen, la marca **Sin Codex, en un chat** te dice qué archivos pegar. Algunas actividades solo tienen la opción a mano, porque el texto ya está escrito y el chat no agregaría nada.
+
+Los chats gratuitos también tienen límites de uso. Y si tu cuenta incluye Codex en la aplicación de escritorio, podés probar los pedidos ahí, aunque las pantallas son distintas de las de este capítulo.
+
 ::: {.callout-note collapse="true"}
 ## Para ampliar, otros agentes de terminal
 
@@ -533,7 +599,7 @@ Hay configuraciones que no dejan que la terminal abra el navegador. En ese caso 
 
 ### Codex avisa que llegaste al límite de uso
 
-El límite se renueva después de un tiempo, y mientras tanto podés hacer la alternativa sin agente de la actividad. Para no llegar al límite, hacé pedidos chicos y evitá los muy amplios, como “revisá todo”.
+El límite se renueva después de un tiempo, y mientras tanto podés hacer la actividad con una de las alternativas sin Codex. Para no llegar al límite, hacé pedidos chicos y evitá los muy amplios, como “revisá todo”.
 
 ### Codex responde en inglés
 
@@ -555,6 +621,8 @@ Los comandos con barra configuran la sesión. `/status` muestra la carpeta y los
 
 Una aprobación nos muestra el cambio antes de que ocurra. Después, la verificación con `dir` y `Get-Content` desde otra terminal nos da evidencia que no depende de lo que dice el agente.
 
+Los mismos pedidos sirven en un chat gratuito. En ese caso pegamos nosotros los archivos, copiamos el resultado y hacemos la misma verificación.
+
 ## Desafío
 
 Abrí Codex otra vez en `practica_archivos` y comprobá que los permisos estén en **Read Only**.
@@ -569,6 +637,8 @@ Abrí Codex otra vez en `practica_archivos` y comprobá que los permisos estén 
 
 5. Escribí cuatro oraciones que cuenten qué pediste, qué propuso el agente, qué aprobaste y cómo verificaste el resultado.
 
-**Sin acceso a Codex.** Creá el archivo con el Bloc de notas y hacé la misma verificación desde PowerShell.
+**Sin Codex, en un chat.** Pedí el contenido de `lista.txt` con las mismas indicaciones, revisalo antes de copiarlo y guardá el archivo vos. Después hacé los pasos 4 y 5.
+
+**Sin Codex, a mano.** Creá el archivo con el Bloc de notas y hacé la misma verificación desde PowerShell.
 
 En el próximo capítulo aprendemos a convertir una intención general en un pedido que diga qué querés, dónde, con qué restricciones y cómo comprobar el resultado.

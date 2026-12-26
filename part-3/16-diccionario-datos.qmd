@@ -129,7 +129,9 @@ No modifiques ningún otro archivo.
 3. Revisá la propuesta de cambio. Como es un archivo nuevo, todas las líneas van a aparecer con `+`. Leela entera antes de aprobarla.
 :::
 
-**Sin acceso a Codex.** Escribí el diccionario con el editor, tomando como modelo `proyectos\04-escalas\diccionario.md`. No lo copies tal cual, completalo leyendo tu propio `experiment.js`.
+**Sin Codex, en un chat.** Pegá `experiment.js` debajo del pedido, guardá la respuesta como `diccionario.md` y leela entera contra el código.
+
+**Sin Codex, a mano.** Escribí el diccionario con el editor, tomando como modelo `proyectos\04-escalas\diccionario.md`. No lo copies tal cual, completalo leyendo tu propio `experiment.js`.
 
 ## Qué hizo el agente
 
@@ -214,7 +216,7 @@ No modifiques ninguna otra parte del archivo ni otros archivos.
 Por último, resolvé las celdas PENDIENTE que queden. Para cada una, decidí qué va y pedí el cambio con el texto exacto, o editala vos con el editor.
 :::
 
-**Sin acceso a Codex.** Agregá las secciones con el editor.
+**Sin Codex, a mano.** Agregá las secciones con el editor.
 
 ## Conectar el diccionario con el README
 

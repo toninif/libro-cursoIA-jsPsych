@@ -118,7 +118,9 @@ No modifiques ningún archivo.
 3. Comprobá cada respuesta por tu cuenta, con `dir`, `Select-String` y el editor.
 :::
 
-**Sin acceso a Codex.** Respondé vos las cinco preguntas con esas mismas herramientas.
+**Sin Codex, en un chat.** Pegá `index.html`, `experiment.js` y la salida de `dir` debajo del pedido, y comprobá cada respuesta con esas mismas herramientas.
+
+**Sin Codex, a mano.** Respondé vos las cinco preguntas con esas mismas herramientas.
 
 La cuarta pregunta se adelanta a un error muy común. Windows no distingue mayúsculas de minúsculas en los nombres de archivo, así que `Experiment.js` y `experiment.js` son el mismo archivo. GitHub Pages sí las distingue, y por esa diferencia un estudio que funciona en tu computadora puede no funcionar publicado.
 

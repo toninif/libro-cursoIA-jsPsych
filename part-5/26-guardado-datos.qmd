@@ -270,7 +270,9 @@ Antes de modificar archivos, explicá qué cambios vas a hacer y esperá mi apro
 4. Revisá la propuesta. Fijate en especial que la línea `localSave` quede dentro de la condición `if (!datapipe_configurado)` y que la dirección de la extensión tenga la versión `0.2.0`.
 :::
 
-**Sin acceso a Codex.** Copiá la línea a `index.html` y el fragmento a `experiment.js` con el editor, o tomá los dos archivos del checkpoint `07-estudio-completo` y volvé a aplicar tus propios cambios.
+**Sin Codex, en un chat.** Pegá `index.html` y `experiment.js` debajo del pedido y hacé la misma revisión antes de copiar el resultado. Tu identificador escribilo después, directamente en el archivo.
+
+**Sin Codex, a mano.** Copiá la línea a `index.html` y el fragmento a `experiment.js` con el editor, o tomá los dos archivos del checkpoint `07-estudio-completo` y volvé a aplicar tus propios cambios.
 
 Después, actualizá el consentimiento para que diga adónde van realmente los datos, con un pedido de texto exacto como en el capítulo sobre la construcción del estudio. Cambiá también las marcas `[COMPLETAR: correo de contacto]` por un correo del equipo.
 

@@ -120,7 +120,9 @@ No modifiques ningún archivo. Esperá mi respuesta antes de proponer cambios.
 4. Para cada diferencia real, decidí la corrección y pedila con el texto exacto, o hacela con el editor.
 :::
 
-**Sin acceso a Codex.** Hacé vos la revisión, comparando `experiment.js` con `diccionario.md` línea por línea.
+**Sin Codex, en un chat.** Pegá `experiment.js` y `diccionario.md` debajo del pedido, y comprobá cada diferencia que señale.
+
+**Sin Codex, a mano.** Hacé vos la revisión, comparando `experiment.js` con `diccionario.md` línea por línea.
 
 ## Qué hizo el agente
 

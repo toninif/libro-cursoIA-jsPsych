@@ -208,7 +208,9 @@ Antes de modificar archivos, explicá qué cambios vas a hacer y esperá mi apro
 Para el pedido 2, copiá el contenido de `styles.css` con el botón de copiar del bloque de código y pegalo en el lugar indicado.
 :::
 
-**Sin acceso a Codex.** Creá `styles.css` con el editor y agregá las líneas a `index.html` y `experiment.js`.
+**Sin Codex, en un chat.** En el primer pedido pegá `experiment.js`. Para el segundo, creá `styles.css` vos y pegá `index.html`, así el chat solo ubica las dos líneas nuevas.
+
+**Sin Codex, a mano.** Creá `styles.css` con el editor y agregá las líneas a `index.html` y `experiment.js`.
 
 ## Qué hizo el agente
 

@@ -257,7 +257,7 @@ No modifiques ninguna otra parte de README.md ni otros archivos.
 6. Cerrá Codex con `/exit`.
 :::
 
-**Sin acceso a Codex.** Agregá la sección con el Bloc de notas en el mismo lugar.
+**Sin Codex, a mano.** Agregá la sección con el Bloc de notas en el mismo lugar.
 
 ## Qué hizo el agente
 

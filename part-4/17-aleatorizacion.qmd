@@ -195,7 +195,9 @@ No redactes ítems nuevos. No modifiques ninguna otra parte del archivo ni otros
 4. Revisá la propuesta, compará cada ítem con la tabla de la EFME y aprobala si coincide.
 :::
 
-**Sin acceso a Codex.** Copiá la definición de `escala_motivacion` desde `proyectos\05-aleatorizacion\experiment.js`. En esa versión el ensayo ya incluye `randomize_question_order`, que vas a agregar en el paso siguiente.
+**Sin Codex, en un chat.** Pegá `experiment.js` debajo del pedido y compará cada ítem con la tabla de la EFME antes de copiar el resultado.
+
+**Sin Codex, a mano.** Copiá la definición de `escala_motivacion` desde `proyectos\05-aleatorizacion\experiment.js`. En esa versión el ensayo ya incluye `randomize_question_order`, que vas a agregar en el paso siguiente.
 
 ## Con Codex, aleatorizar y registrar
 
@@ -223,7 +225,9 @@ Antes de modificar archivos, explicá qué cambios vas a hacer y esperá mi apro
 Mirá con atención el cambio en la línea de tiempo. Tienen que desaparecer los dos nombres de las escalas y aparecer un único elemento en su lugar. Si las escalas quedaran dentro de `escalas_en_orden` y también en la línea de tiempo principal, cada persona las respondería dos veces.
 :::
 
-**Sin acceso a Codex.** Hacé los cambios con el editor a partir de los fragmentos de este capítulo.
+**Sin Codex, en un chat.** Pegá la versión actual de `experiment.js` debajo del pedido, con la segunda escala ya agregada, y copiá los tres cambios en su lugar.
+
+**Sin Codex, a mano.** Hacé los cambios con el editor a partir de los fragmentos de este capítulo.
 
 ## Qué hizo el agente
 

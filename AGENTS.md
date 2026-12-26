@@ -279,7 +279,7 @@ Priorizar:
 - GitHub;
 - VS Code u otro editor gratuito;
 - Quarto;
-- Codex cuando el plan de cada estudiante lo incluya, siempre con una alternativa sin agente. En diciembre de 2026 el plan gratuito de ChatGPT no incluye la versión de terminal.
+- Codex cuando el plan de cada estudiante lo incluya, siempre con alternativas gratuitas, marcadas como "Sin Codex, en un chat" y "Sin Codex, a mano". En diciembre de 2026 el plan gratuito de ChatGPT no incluye la versión de terminal.
 
 Las herramientas pagas pueden mencionarse como alternativas opcionales, nunca como requisito.
 

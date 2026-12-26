@@ -148,7 +148,7 @@ No modifiques ningún otro archivo.
 6. Comprobá que la respuesta mencione las reglas de `AGENTS.md`.
 :::
 
-**Sin acceso a Codex.** Copiá el `AGENTS.md` del checkpoint 07 a tu proyecto.
+**Sin Codex, a mano.** Copiá el `AGENTS.md` del checkpoint 07 a tu proyecto.
 
 El paso 5 verifica que el agente realmente lee el archivo. Si la respuesta no menciona tus reglas, fijate que hayas abierto Codex en la carpeta del proyecto y que el archivo se llame exactamente `AGENTS.md`.
 
@@ -189,7 +189,9 @@ Antes de modificar archivos, explicá qué cambios vas a hacer y esperá mi apro
 ```
 :::
 
-**Sin acceso a Codex.** Hacé el reemplazo con el editor, usando como modelo el ensayo `escala_organizacion`.
+**Sin Codex, en un chat.** Pegá `AGENTS.md` y `experiment.js` debajo del pedido, porque el chat no conoce tus reglas si no se las mostrás. Compará cada ítem con la publicación antes de copiar el resultado.
+
+**Sin Codex, a mano.** Hacé el reemplazo con el editor, usando como modelo el ensayo `escala_organizacion`.
 
 Antes de aprobar, compará la propuesta con la publicación original y no con tu especificación. Si en la especificación hubiera un error de transcripción, compararla con el código no lo detectaría.
 

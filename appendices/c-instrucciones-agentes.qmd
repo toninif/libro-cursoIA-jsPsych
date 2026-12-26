@@ -15,6 +15,8 @@ Los patrones están agrupados según el objetivo, que puede ser inspeccionar, pl
 
 3. **Usado en.** El capítulo donde el patrón aparece por primera vez.
 
+Los patrones sirven con un agente y también en un chat, si pegás los archivos que nombra el pedido. Ver [Los mismos pedidos en un chat](../part-2/07-codex-terminal.qmd#sec-chat).
+
 El texto entre corchetes, como `[nombre del archivo]`, marca lo que tenés que reemplazar. Borrá los corchetes al escribir el pedido.
 
 ::: {.callout-warning}

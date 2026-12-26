@@ -294,7 +294,9 @@ Antes de modificar archivos, explicá qué cambios vas a hacer y esperá mi apro
 
 Cuando revises, mirá bien la dirección del plugin. Si el agente propone otra versión o una dirección sin número de versión, rechazá la propuesta y pedile que use la dirección exacta. Es una decisión técnica que ya tomaste en el pedido.
 
-**Sin acceso a Codex.** Agregá la línea a `index.html` y el fragmento `pregunta_edad` a `experiment.js` con el editor. Después cambiá la línea de tiempo para que quede `jsPsych.run([bienvenida, pregunta_edad, cierre]);`.
+**Sin Codex, en un chat.** Pegá `index.html` y `experiment.js` debajo del pedido. Cuando el plan coincida, pedí las líneas de cada archivo, revisalas y copialas en su lugar.
+
+**Sin Codex, a mano.** Agregá la línea a `index.html` y el fragmento `pregunta_edad` a `experiment.js` con el editor. Después cambiá la línea de tiempo para que quede `jsPsych.run([bienvenida, pregunta_edad, cierre]);`.
 
 ## Qué hizo el agente
 

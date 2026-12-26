@@ -121,7 +121,7 @@ Ver el [capítulo 24](../part-5/24-construccion-estudio.qmd).
 - **Qué se observa.** Después de iniciar sesión, Codex avisa que tu plan no lo incluye o no te deja mandar pedidos.
 - **Qué significa.** En diciembre de 2026, el plan gratuito de ChatGPT no incluye Codex en la terminal.
 - **Qué comprobar primero.** Qué plan tiene tu cuenta y qué incluye hoy, en la página de precios de Codex.
-- **Cómo saber si se corrigió.** Codex responde a un pedido chico. Si tu plan no lo incluye, seguí con las alternativas marcadas como “Sin acceso a Codex”.
+- **Cómo saber si se corrigió.** Codex responde a un pedido chico. Si tu plan no lo incluye, seguí con las alternativas marcadas como “Sin Codex”, en un chat o a mano.
 
 Ver el [capítulo 7](../part-2/07-codex-terminal.qmd).
 
@@ -129,7 +129,7 @@ Ver el [capítulo 7](../part-2/07-codex-terminal.qmd).
 
 - **Qué se observa.** Un mensaje que indica que se alcanzó el límite.
 - **Qué significa.** Tu plan tiene una cantidad máxima de uso por período.
-- **Qué comprobar primero.** Esperá a que el límite se renueve y realizá mientras tanto la alternativa sin agente.
+- **Qué comprobar primero.** Esperá a que el límite se renueve y hacé mientras tanto la actividad con una de las alternativas sin Codex.
 - **Cómo saber si se corrigió.** Codex vuelve a responder. Para evitarlo, formulá pedidos pequeños.
 
 Ver el [capítulo 7](../part-2/07-codex-terminal.qmd).

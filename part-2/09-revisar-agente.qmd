@@ -368,7 +368,9 @@ No modifiques ningún archivo.
 10. Cerrá Codex con `/exit`.
 :::
 
-**Sin acceso a Codex.** Agregá el cuarto punto a mano con el Bloc de notas y después hacé la verificación de la sección siguiente.
+**Sin Codex, en un chat.** Hacé los pasos 1 y 2. Pegá `README.md` debajo del primer pedido, revisá la línea que te devuelve, agregala al archivo y guardá. Para el segundo pedido, pegá las dos versiones, la de `respaldos` y la nueva.
+
+**Sin Codex, a mano.** Agregá el cuarto punto a mano con el Bloc de notas y después hacé la verificación de la sección siguiente.
 
 ## Qué hizo el agente
 

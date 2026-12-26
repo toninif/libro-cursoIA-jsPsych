@@ -145,7 +145,9 @@ No modifiques ningún archivo.
 
 Seguramente el agente describa `rt` y `time_elapsed` con precisión, porque son parte del funcionamiento general de jsPsych. Fijate en dos cosas, si dice que el `rt` de las escalas corresponde a todos los ítems juntos y si distingue el tiempo de respuesta de un tiempo de reacción. Si la explicación deja algo afuera o dice algo distinto, es una buena ocasión para aplicar la regla del curso y contrastar lo que dice el agente con otras fuentes.
 
-**Sin acceso a Codex.** Leé `experiment.js` y escribí vos esa explicación.
+**Sin Codex, en un chat.** Pegá `experiment.js` debajo del pedido y hacé la misma comparación.
+
+**Sin Codex, a mano.** Leé `experiment.js` y escribí vos esa explicación.
 
 ## Qué hizo el agente
 
