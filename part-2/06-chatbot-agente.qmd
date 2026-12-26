@@ -209,7 +209,7 @@ Cada una de esas elecciones es una decisión metodológica, y le corresponde al 
 
 La regla del curso resume esta división del trabajo.
 
-> El agente puede implementar una decisión; el investigador debe decidir qué implementar y verificar que sea correcto.
+> El agente puede implementar una decisión, pero el investigador debe decidir qué implementar y verificar que sea correcto.
 
 ## Por qué nos importa en Psicología
 

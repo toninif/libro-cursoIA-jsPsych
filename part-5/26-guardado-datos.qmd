@@ -49,6 +49,14 @@ tu espacio de almacenamiento: Google Drive o Zenodo
 
 DataPipe comprueba que el experimento exista y esté aceptando datos, y después escribe el archivo en tu espacio. En condiciones normales no se queda con una copia. La documentación de DataPipe tiene una [página sobre privacidad](https://pipe.jspsych.org/docs/privacy) con los detalles, pensada para responder las preguntas de un comité de ética.
 
+Tres datos de esa página conviene tenerlos en cuenta.
+
+1. Los servidores de DataPipe están en Estados Unidos. Si tu Google Drive no responde en el momento del envío, el archivo espera ahí, cifrado, y se borra en una o dos semanas.
+
+2. Google, que aloja a DataPipe, guarda durante 30 días un registro técnico de los pedidos que recibe, donde puede figurar la dirección IP. Quien investiga no lo ve.
+
+3. DataPipe no está preparado para datos de salud protegidos, como los de una historia clínica.
+
 ::: {.callout-warning}
 ## DataPipe cambió en septiembre de 2026
 
@@ -63,7 +71,7 @@ DataPipe ofrece tres destinos y en este libro presentamos dos. El tercero, Datav
 |:---|:---|:---|
 | Qué es | Tu espacio personal de Google. | Un repositorio abierto de datos de investigación, administrado por el CERN. |
 | Dónde quedan los datos | En una carpeta de tu Drive, privada. | En un depósito que permanece privado hasta que lo publicás. |
-| Límites | La cuota gratuita de 15 GB, compartida con Gmail y Fotos. | 100 archivos por depósito. DataPipe agrupa los archivos para no superarlo. |
+| Límites | La cuota gratuita de 15 GB, compartida con Gmail y Fotos. | 100 archivos y 50 GB por depósito. DataPipe agrupa los archivos para no superarlo. |
 | Publicación | No publica nada. | Publicar genera un DOI, un identificador permanente para citar los datos. |
 | Conviene cuando | Querés un destino sencillo y privado. | Querés dejar los datos listos para compartirlos de forma abierta. |
 
@@ -80,6 +88,8 @@ En Zenodo, el depósito queda privado mientras no lo publiques, y DataPipe nunca
 3. **Los datos tienen que estar documentados.** Publicá el diccionario de variables junto con los datos.
 
 4. **La publicación es permanente.** Un registro publicado con DOI está pensado para quedar disponible, así que no lo publiques hasta estar seguro.
+
+Hay además un paso técnico. Cuando termina la recolección, en el panel de DataPipe hay que usar **Finalize**, que junta los archivos pendientes en el depósito y deja de aceptar envíos. No se puede deshacer, así que hacelo solo cuando ya no esperes más respuestas. Finalizar no publica nada, porque la publicación se hace después, desde Zenodo.
 
 En este libro, el depósito de Zenodo queda privado, y solo se publica si se cumplen las tres primeras condiciones.
 
@@ -262,7 +272,15 @@ Antes de modificar archivos, explicá qué cambios vas a hacer y esperá mi apro
 
 **Sin acceso a Codex.** Copiá la línea a `index.html` y el fragmento a `experiment.js` con el editor, o tomá los dos archivos del checkpoint `07-estudio-completo` y volvé a aplicar tus propios cambios.
 
-Después, actualizá el consentimiento para que diga adónde van realmente los datos, con un pedido de texto exacto como en el capítulo anterior. Cambiá también las marcas `[COMPLETAR: correo de contacto]` por un correo del equipo.
+Después, actualizá el consentimiento para que diga adónde van realmente los datos, con un pedido de texto exacto como en el capítulo sobre la construcción del estudio. Cambiá también las marcas `[COMPLETAR: correo de contacto]` por un correo del equipo.
+
+::: {.callout-important}
+## “Anónima” ya no es exacto
+
+Hasta ahora el consentimiento decía que la participación era anónima, y mientras el archivo se descargaba en tu computadora era cierto. Al publicar el estudio, los servicios que lo entregan y que reciben los datos registran direcciones IP por su cuenta, aunque vos no las veas. La propia documentación de DataPipe habla de datos desidentificados o seudonimizados, y no de datos anónimos.
+
+Por eso el checkpoint 07 reemplaza “Es voluntaria y anónima” por una frase que podés sostener, “Es voluntaria y no te pedimos tu nombre ni datos de contacto”. Consultá la redacción final con tu docente o con el comité de ética de tu institución.
+:::
 
 ## Qué hizo el agente
 
@@ -300,7 +318,7 @@ Fijate también que el agente no escribió tu identificador de DataPipe. El pedi
 
 Si en el paso 5 aparece el mensaje de error aunque la recolección esté activada, puede ser que tu navegador restrinja los envíos desde páginas abiertas como archivos locales. En ese caso, repetí la prueba desde la dirección publicada, en el próximo capítulo. Si el error sigue, abrí la consola con `F12` y leé el mensaje de DataPipe.
 
-Los archivos de prueba cuentan como sesiones en DataPipe y quedan en tu espacio de almacenamiento. Anotá sus nombres para dejarlos afuera del análisis, o borralos de tu carpeta de Drive. En Zenodo, borrá los archivos de prueba del depósito antes de publicarlo.
+Los archivos de prueba cuentan como sesiones en DataPipe y quedan en tu espacio de almacenamiento. Anotá sus nombres para dejarlos afuera del análisis, o borralos de tu carpeta de Drive. En Zenodo, borralos del depósito antes de empezar a recolectar, porque después DataPipe los agrupa con los demás.
 
 ## Errores frecuentes
 

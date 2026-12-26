@@ -38,6 +38,9 @@ Alojamiento web
 Aprobación
 : Pregunta que un agente hace antes de realizar una acción. Muestra qué quiere hacer y permite aceptar o rechazar. Ver [capítulo 6](../part-2/06-chatbot-agente.qmd).
 
+Aquiescencia
+: Tendencia a estar de acuerdo con las afirmaciones de una escala, digan lo que digan. Ver [capítulo 14](../part-3/14-escalas-psicologicas.qmd).
+
 Archivo
 : Unidad de información guardada con un nombre. Puede contener texto, imágenes, sonidos, datos o instrucciones. Ver [capítulo 1](../part-1/01-computadora.qmd) y [capítulo 2](../part-1/02-archivos-carpetas-rutas.qmd).
 
@@ -462,6 +465,9 @@ Ruta relativa
 : Ruta que describe una ubicación a partir de la carpeta actual. Ver [capítulo 2](../part-1/02-archivos-carpetas-rutas.qmd).
 
 ## S {.unnumbered}
+
+Sandbox
+: Espacio aislado donde un programa se ejecuta sin acceso al resto de la computadora. Ver [capítulo 7](../part-2/07-codex-terminal.qmd).
 
 Salida
 : Resultado que la computadora comunica, como un texto en pantalla, un sonido o un archivo creado. Ver [capítulo 1](../part-1/01-computadora.qmd).

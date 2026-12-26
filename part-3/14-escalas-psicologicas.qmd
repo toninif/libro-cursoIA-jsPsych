@@ -96,7 +96,7 @@ Esta es su especificación.
 
 En los ítems 1, 2 y 4, estar de acuerdo indica más organización. En el ítem 3 pasa lo contrario, porque estar de acuerdo con “Dejo el estudio para el último momento” indica menos organización. Ese es un **ítem invertido**.
 
-Las escalas incluyen ítems invertidos para detectar respuestas automáticas, como marcar siempre la misma opción sin leer. Antes de sumar, el ítem invertido se transforma para que todos los ítems apunten en la misma dirección.
+Muchas escalas incluyen ítems invertidos para compensar la tendencia a estar de acuerdo con todo, que se llama **aquiescencia**. También ayudan a detectar respuestas automáticas, como marcar siempre la misma opción sin leer. Antes de sumar, el ítem invertido se transforma para que todos los ítems apunten en la misma dirección.
 
 ## jsPsych cuenta desde cero
 

@@ -60,7 +60,7 @@ Esta tabla responde a una pregunta que aparece mucho al revisar un cambio. ¿Dó
 | Dónde se guardan los datos | Extensión de DataPipe en `initJsPsych` | `experiment_id: DATAPIPE_ID` | [26](../part-5/26-guardado-datos.qmd) |
 | Cuándo se envían los datos | Parámetro `stream` de la extensión | `stream: false` | [26](../part-5/26-guardado-datos.qmd) |
 | Barra de progreso | Configuración de `initJsPsych` | `show_progress_bar: true` | [21](../part-4/21-presentacion-encuesta.qmd) |
-| Apariencia | `styles.css` | `font-size: 18px;` | [21](../part-4/21-presentacion-encuesta.qmd) |
+| Apariencia | `styles.css` | `font-size: 20px;` | [21](../part-4/21-presentacion-encuesta.qmd) |
 | Versión de jsPsych y plugins | Direcciones de `index.html` | `jspsych@8.3.0` | [12](../part-3/12-primer-jspsych.qmd) |
 
 : Dónde se define cada decisión {#tbl-decisiones}

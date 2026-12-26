@@ -59,9 +59,9 @@ Google Forms ofrece varios tipos de pregunta, y cada uno produce un tipo de dato
 |:---|:---|:---|
 | Respuesta corta | Un campo de una línea | Un texto breve o un número |
 | Párrafo | Un campo de varias líneas | Un texto extenso |
-| Opción múltiple | Varias opciones; se elige una | Una categoría |
-| Casillas de verificación | Varias opciones; se eligen varias | Una lista de categorías |
-| Desplegable | Una lista que se abre; se elige una | Una categoría |
+| Opción múltiple | Varias opciones, se elige una | Una categoría |
+| Casillas de verificación | Varias opciones, se eligen varias | Una lista de categorías |
+| Desplegable | Una lista que se abre, se elige una | Una categoría |
 | Escala lineal | Números en una línea, por ejemplo del 1 al 5 | Un valor ordenado |
 | Cuadrícula de opción múltiple | Varias filas con las mismas opciones | Un valor por fila |
 

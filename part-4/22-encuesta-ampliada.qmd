@@ -49,7 +49,7 @@ Una forma clara de describir el estudio es una tabla con una fila por pantalla, 
 | 6 | `carrera` | survey-text | `carrera` | Ninguna |
 | 7 | `recursos` | survey-multi-select | `recursos` | Ninguna |
 | 8 | `herramientas_ia` | survey-text | `herramientas_ia` | Solo si `recursos` incluye “Herramientas de IA”. |
-| 9 y 10 | `escala_organizacion` y `escala_motivacion` | survey-likert | `efoe_1` a `efoe_4`; `efme_1` a `efme_3`, `control_atencion` | Orden aleatorio de escalas y de ítems. Variable derivada `atencion_correcta`. |
+| 9 y 10 | `escala_organizacion` y `escala_motivacion` | survey-likert | `efoe_1` a `efoe_4` y `efme_1` a `efme_3`, con `control_atencion` | Orden aleatorio de escalas y de ítems. Variable derivada `atencion_correcta`. |
 | 11 | `comentarios` | survey-text | `comentarios` | Opcional. |
 | 12 | `cierre` | html-button-response | Ninguna | Descarga de datos. |
 

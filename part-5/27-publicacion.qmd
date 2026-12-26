@@ -118,6 +118,8 @@ No modifiques ningún archivo.
 3. Comprobá cada respuesta por tu cuenta, con `dir`, `Select-String` y el editor.
 :::
 
+**Sin acceso a Codex.** Respondé vos las cinco preguntas con esas mismas herramientas.
+
 La cuarta pregunta se adelanta a un error muy común. Windows no distingue mayúsculas de minúsculas en los nombres de archivo, así que `Experiment.js` y `experiment.js` son el mismo archivo. GitHub Pages sí las distingue, y por esa diferencia un estudio que funciona en tu computadora puede no funcionar publicado.
 
 ## Opción 1. Subir los archivos desde el navegador
@@ -188,7 +190,7 @@ La interfaz de GitHub está en inglés y cambia cada tanto. Si no encontrás una
 
 Estas participaciones de prueba quedan en tu espacio de almacenamiento. Anotá sus identificadores para dejarlas afuera del análisis, o borralas antes de recolectar.
 
-A partir de ahora, la dirección publicada es tu estudio, y la podés compartir con las personas participantes. Dejá **Accept new data** activado mientras dure la recolección y apagalo cuando termine.
+A partir de ahora, la dirección publicada es tu estudio, y la podés compartir con las personas participantes. Dejá **Accept new data** activado mientras dure la recolección y apagalo cuando termine. Si elegiste Zenodo, usá también **Finalize**, como vimos en el capítulo anterior.
 
 ## Cambiar un estudio publicado es cambiar el procedimiento
 

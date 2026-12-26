@@ -43,10 +43,10 @@ Al principio los proyectos vienen muy guiados. Con el correr de los capítulos v
 
 A lo largo del libro vamos a construir `mi-primer-estudio`. Empieza siendo una carpeta con un archivo de documentación y termina siendo una encuesta completa, con consentimiento, escalas, reglas condicionales y datos que llegan a tu propio espacio de almacenamiento.
 
-Para que nadie quede atrás, el libro trae puntos de recuperación que llamamos *checkpoints*. Si en algún momento tu versión deja de funcionar, podés retomar desde una etapa anterior y seguir.
+Para que nadie quede atrás, el libro trae puntos de recuperación que llamamos *checkpoints*. Si en algún momento tu versión deja de funcionar, podés retomar desde una etapa anterior y seguir. En el [capítulo 5](part-1/05-proyecto.qmd) te mostramos cómo descargarlos.
 
 ::: {.callout-note}
 ## Estado actual
 
-El libro tiene sus veintiocho capítulos, los seis apéndices y los checkpoints del proyecto. Las instrucciones sobre herramientas que cambian seguido, como Codex, DataPipe y GitHub, las revisamos en septiembre de 2026.
+El libro tiene sus veintiocho capítulos, los seis apéndices y los checkpoints del proyecto. Las instrucciones sobre herramientas que cambian seguido, como Codex, DataPipe y GitHub, las revisamos en diciembre de 2026.
 :::
