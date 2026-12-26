@@ -79,9 +79,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-0840d38038a012555ded72f5a6d3d77f.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-8ddf5604d0e8fcb3b47230dea4b9293c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-c0657bc60855933e7c3b2570d60b5f6d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-8ddf5604d0e8fcb3b47230dea4b9293c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f6e8a0d711c9a74e987fbe71cdfda557.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-ae432b2af83b2310ef8e19d029320499.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-f6e8a0d711c9a74e987fbe71cdfda557.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -713,11 +713,11 @@ Idea clave
 <section id="selector-y-declaraciones" class="level3" data-number="21.4.1">
 <h3 data-number="21.4.1" class="anchored" data-anchor-id="selector-y-declaraciones"><span class="header-section-number">21.4.1</span> Selector y declaraciones</h3>
 <p>Una regla de CSS dice a qué elementos se aplica y qué apariencia tienen que tener.</p>
-<div class="sourceCode" id="cb3"><pre class="sourceCode css code-with-copy"><code class="sourceCode css"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a>body {</span>
-<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>  <span class="kw">font-size</span><span class="ch">:</span> <span class="dv">18</span><span class="dt">px</span><span class="op">;</span></span>
+<div class="sourceCode" id="cb3"><pre class="sourceCode css code-with-copy"><code class="sourceCode css"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="fu">.jspsych-display-element</span> {</span>
+<span id="cb3-2"><a href="#cb3-2" aria-hidden="true" tabindex="-1"></a>  <span class="kw">font-size</span><span class="ch">:</span> <span class="dv">20</span><span class="dt">px</span><span class="op">;</span></span>
 <span id="cb3-3"><a href="#cb3-3" aria-hidden="true" tabindex="-1"></a>  <span class="kw">line-height</span><span class="ch">:</span> <span class="dv">1.5</span><span class="op">;</span></span>
 <span id="cb3-4"><a href="#cb3-4" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></pre></div>
-<p>La primera parte, <code>body</code>, es el <strong>selector</strong>, que indica a qué elementos se aplica la regla. <code>body</code> es el cuerpo de la página, o sea, todo su contenido. Entre llaves van las <strong>declaraciones</strong>. Cada una tiene una propiedad y un valor, unidos por dos puntos y terminados en punto y coma. <code>font-size: 18px</code> pone el tamaño del texto en 18 píxeles y <code>line-height: 1.5</code> pone el espacio entre líneas en una vez y media el tamaño del texto.</p>
+<p>La primera parte, <code>.jspsych-display-element</code>, es el <strong>selector</strong>, que indica a qué elementos se aplica la regla. El punto del principio indica que se refiere a una <strong>clase</strong>, que es un nombre que jsPsych les pone a ciertos elementos. Esta es la del espacio donde aparecen las pantallas del estudio. Entre llaves van las <strong>declaraciones</strong>. Cada una tiene una propiedad y un valor, unidos por dos puntos y terminados en punto y coma. <code>font-size: 20px</code> pone el tamaño del texto en 20 píxeles, un poco más que los 18 que usa jsPsych, y <code>line-height: 1.5</code> pone el espacio entre líneas en una vez y media el tamaño del texto.</p>
 <p>Para este curso no hace falta aprender CSS. Lo que hace falta es poder leer una regla, reconocer qué cambia y comprobar su efecto.</p>
 </section>
 </section>
@@ -726,9 +726,9 @@ Idea clave
 <p>El archivo <code>styles.css</code> de tu estudio tiene tres partes.</p>
 <div class="sourceCode" id="cb4"><pre class="sourceCode css code-with-copy"><code class="sourceCode css"><span id="cb4-1"><a href="#cb4-1" aria-hidden="true" tabindex="-1"></a><span class="co">/* Apariencia del estudio. Estos estilos cambian cómo se ve el estudio, no su procedimiento. */</span></span>
 <span id="cb4-2"><a href="#cb4-2" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="co">/* Texto más grande y con más espacio entre líneas, para facilitar la lectura */</span></span>
-<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a>body {</span>
-<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>  <span class="kw">font-size</span><span class="ch">:</span> <span class="dv">18</span><span class="dt">px</span><span class="op">;</span></span>
+<span id="cb4-3"><a href="#cb4-3" aria-hidden="true" tabindex="-1"></a><span class="co">/* Texto más grande, para facilitar la lectura */</span></span>
+<span id="cb4-4"><a href="#cb4-4" aria-hidden="true" tabindex="-1"></a><span class="fu">.jspsych-display-element</span> {</span>
+<span id="cb4-5"><a href="#cb4-5" aria-hidden="true" tabindex="-1"></a>  <span class="kw">font-size</span><span class="ch">:</span> <span class="dv">20</span><span class="dt">px</span><span class="op">;</span></span>
 <span id="cb4-6"><a href="#cb4-6" aria-hidden="true" tabindex="-1"></a>  <span class="kw">line-height</span><span class="ch">:</span> <span class="dv">1.5</span><span class="op">;</span></span>
 <span id="cb4-7"><a href="#cb4-7" aria-hidden="true" tabindex="-1"></a>}</span>
 <span id="cb4-8"><a href="#cb4-8" aria-hidden="true" tabindex="-1"></a></span>
@@ -759,8 +759,8 @@ Idea clave
 <span id="cb4-33"><a href="#cb4-33" aria-hidden="true" tabindex="-1"></a>}</span></code><button title="Copiar al portapapeles" class="code-copy-button"><i class="bi"></i></button></pre></div>
 <ol type="1">
 <li><p>Lo que está entre <code>/*</code> y <code>*/</code> son comentarios de CSS, y cumplen la misma función que <code>//</code> en JavaScript.</p></li>
-<li><p>La regla de <code>body</code> agranda el texto y el espacio entre líneas.</p></li>
-<li><p>La regla de <code>.jspsych-content</code> limita el ancho del contenido, porque las líneas muy largas se leen mal en pantallas grandes. El punto del principio indica que el selector se refiere a una <strong>clase</strong>, que es un nombre que jsPsych les pone a ciertos elementos.</p></li>
+<li><p>La regla de <code>.jspsych-display-element</code> agranda el texto. Los ítems de las escalas y los botones no cambian, porque jsPsych les pone un tamaño propio.</p></li>
+<li><p>La regla de <code>.jspsych-content</code> limita el ancho del contenido, porque las líneas muy largas se leen mal en pantallas grandes.</p></li>
 <li><p>El bloque <code>@media (max-width: 600px)</code> tiene reglas que solo se aplican cuando la pantalla mide 600 píxeles de ancho o menos, como la de un celular. Esas reglas agregan un margen a los costados y muestran las opciones de las escalas una debajo de la otra, en vez de una al lado de la otra.</p></li>
 </ol>
 <p>Los selectores del bloque para celulares son largos porque el plugin <code>survey-likert</code> agrega sus propios estilos al mostrar la escala. Para que los estilos del estudio tengan prioridad, los selectores tienen que ser más específicos, y <code>!important</code> cumple esa misma función en un caso puntual. No hace falta que memorices estos detalles. Si algún día un estilo no se aplica, podés pedirle al agente que te explique por qué.</p>
@@ -857,7 +857,7 @@ Actividad guiada
 <ol type="1">
 <li><p>Recargá el estudio con <code>F5</code> y comprobá que aparezca la barra de progreso con el texto “Progreso”.</p></li>
 <li><p>Avanzá algunas pantallas y comprobá que la barra avance.</p></li>
-<li><p>Comprobá que el texto se vea más grande que antes y que las escalas muestren las opciones en horizontal.</p></li>
+<li><p>Comprobá que el texto de la bienvenida se vea más grande que antes y que las escalas muestren las opciones en horizontal.</p></li>
 </ol>
 <p><strong>En la simulación de celular.</strong></p>
 <ol start="4" type="1">
@@ -958,7 +958,7 @@ Ver respuestas posibles
 <section id="desafío" class="level2" data-number="21.16">
 <h2 data-number="21.16" class="anchored" data-anchor-id="desafío"><span class="header-section-number">21.16</span> Desafío</h2>
 <ol type="1">
-<li><p>Cambiá en <code>styles.css</code> el tamaño del texto de 18 a 20 píxeles. Mirá el efecto en la computadora y en la simulación de celular, y después volvé a 18.</p></li>
+<li><p>Cambiá en <code>styles.css</code> el tamaño del texto de 20 a 24 píxeles. Mirá el efecto en la computadora y en la simulación de celular, y después volvé a 20.</p></li>
 <li><p>Proponé una regla nueva que cambie el color del texto de las instrucciones. Antes de aplicarla, pensá si el color que elegiste mantiene buen contraste con el fondo blanco.</p></li>
 <li><p>Imaginá que una escala validada dice en sus instrucciones que las opciones tienen que ir en horizontal. Explicá qué harías con la regla para celulares y qué alternativas tendrías.</p></li>
 <li><p>Explicá qué información tendrías que registrar en los datos para saber si cada persona respondió desde una pantalla angosta o ancha. No la implementes, describí la variable como si fuera una fila del diccionario.</p></li>

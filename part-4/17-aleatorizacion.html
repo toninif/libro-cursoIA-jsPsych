@@ -79,9 +79,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-0840d38038a012555ded72f5a6d3d77f.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-8ddf5604d0e8fcb3b47230dea4b9293c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-c0657bc60855933e7c3b2570d60b5f6d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-8ddf5604d0e8fcb3b47230dea4b9293c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f6e8a0d711c9a74e987fbe71cdfda557.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-ae432b2af83b2310ef8e19d029320499.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-f6e8a0d711c9a74e987fbe71cdfda557.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -806,7 +806,7 @@ Tabla&nbsp;17.2: Ítems de la escala ficticia de motivación para el estudio
 <p>Con esta línea, cada vez que aparece la escala, jsPsych mezcla el orden de los ítems. Además, registra el orden que usó en una columna llamada <code>question_order</code>.</p>
 <pre class="text"><code>question_order: [2,0,3,1]</code></pre>
 <p>Cada número es la posición del ítem en la definición de <code>experiment.js</code>, contando desde cero. En el ejemplo, la persona vio primero el ítem de la posición 2 (<code>efoe_3</code>), después el de la posición 0 (<code>efoe_1</code>), después el 3 (<code>efoe_4</code>) y al final el 1 (<code>efoe_2</code>).</p>
-<p>Las respuestas se siguen registrando con el nombre de cada ítem. <code>efoe_3</code> es siempre “Dejo el estudio para el último momento”, aparezca donde aparezca. Esa es una de las razones por las que cada ítem tiene su propio <code>name</code>, porque sin nombres las respuestas se registrarían por posición y con orden aleatorio sería imposible interpretarlas.</p>
+<p>Las respuestas se siguen registrando con el nombre de cada ítem. <code>efoe_3</code> es siempre “Dejo el estudio para el último momento”, aparezca donde aparezca. Esa es una de las razones por las que cada ítem tiene su propio <code>name</code>, porque sin nombres jsPsych los llamaría <code>Q0</code>, <code>Q1</code> y así, según su posición en la definición, y con orden aleatorio es muy fácil creer que esos números indican la posición en pantalla.</p>
 </section>
 <section id="mezclar-las-escalas" class="level2" data-number="17.7">
 <h2 data-number="17.7" class="anchored" data-anchor-id="mezclar-las-escalas"><span class="header-section-number">17.7</span> Mezclar las escalas</h2>

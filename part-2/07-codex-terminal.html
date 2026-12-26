@@ -79,9 +79,9 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-0840d38038a012555ded72f5a6d3d77f.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-8ddf5604d0e8fcb3b47230dea4b9293c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-c0657bc60855933e7c3b2570d60b5f6d.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-8ddf5604d0e8fcb3b47230dea4b9293c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-f6e8a0d711c9a74e987fbe71cdfda557.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-ae432b2af83b2310ef8e19d029320499.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-f6e8a0d711c9a74e987fbe71cdfda557.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -607,13 +607,16 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   <li><a href="#qué-es-codex" id="toc-qué-es-codex" class="nav-link" data-scroll-target="#qué-es-codex"><span class="header-section-number">7.3</span> Qué es Codex</a></li>
   <li><a href="#requisitos" id="toc-requisitos" class="nav-link" data-scroll-target="#requisitos"><span class="header-section-number">7.4</span> Requisitos</a>
   <ul class="collapse">
-  <li><a href="#el-acceso-gratuito-tiene-límites" id="toc-el-acceso-gratuito-tiene-límites" class="nav-link" data-scroll-target="#el-acceso-gratuito-tiene-límites"><span class="header-section-number">7.4.1</span> El acceso gratuito tiene límites</a></li>
+  <li><a href="#el-plan-gratuito-no-incluye-la-versión-de-terminal" id="toc-el-plan-gratuito-no-incluye-la-versión-de-terminal" class="nav-link" data-scroll-target="#el-plan-gratuito-no-incluye-la-versión-de-terminal"><span class="header-section-number">7.4.1</span> El plan gratuito no incluye la versión de terminal</a></li>
   </ul></li>
   <li><a href="#el-comando-de-instalación" id="toc-el-comando-de-instalación" class="nav-link" data-scroll-target="#el-comando-de-instalación"><span class="header-section-number">7.5</span> El comando de instalación</a></li>
   <li><a href="#instalar-y-verificar" id="toc-instalar-y-verificar" class="nav-link" data-scroll-target="#instalar-y-verificar"><span class="header-section-number">7.6</span> Instalar y verificar</a></li>
   <li><a href="#primero-la-carpeta" id="toc-primero-la-carpeta" class="nav-link" data-scroll-target="#primero-la-carpeta"><span class="header-section-number">7.7</span> Primero, la carpeta</a></li>
   <li><a href="#iniciar-sesión" id="toc-iniciar-sesión" class="nav-link" data-scroll-target="#iniciar-sesión"><span class="header-section-number">7.8</span> Iniciar sesión</a></li>
-  <li><a href="#confiás-en-esta-carpeta" id="toc-confiás-en-esta-carpeta" class="nav-link" data-scroll-target="#confiás-en-esta-carpeta"><span class="header-section-number">7.9</span> ¿Confiás en esta carpeta?</a></li>
+  <li><a href="#confiás-en-esta-carpeta" id="toc-confiás-en-esta-carpeta" class="nav-link" data-scroll-target="#confiás-en-esta-carpeta"><span class="header-section-number">7.9</span> ¿Confiás en esta carpeta?</a>
+  <ul class="collapse">
+  <li><a href="#en-windows-puede-aparecer-un-paso-más" id="toc-en-windows-puede-aparecer-un-paso-más" class="nav-link" data-scroll-target="#en-windows-puede-aparecer-un-paso-más"><span class="header-section-number">7.9.1</span> En Windows puede aparecer un paso más</a></li>
+  </ul></li>
   <li><a href="#las-partes-de-la-pantalla" id="toc-las-partes-de-la-pantalla" class="nav-link" data-scroll-target="#las-partes-de-la-pantalla"><span class="header-section-number">7.10</span> Las partes de la pantalla</a></li>
   <li><a href="#los-comandos-con-barra" id="toc-los-comandos-con-barra" class="nav-link" data-scroll-target="#los-comandos-con-barra"><span class="header-section-number">7.11</span> Los comandos con barra</a></li>
   <li><a href="#que-pida-aprobación" id="toc-que-pida-aprobación" class="nav-link" data-scroll-target="#que-pida-aprobación"><span class="header-section-number">7.12</span> Que pida aprobación</a></li>
@@ -715,20 +718,20 @@ Esto cambia seguido
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Los requisitos, los comandos de instalación y las condiciones de acceso de Codex se actualizan a menudo. Lo que sigue describe la situación en septiembre de 2026. Antes de instalar, compará los pasos con la <a href="https://developers.openai.com/codex">documentación oficial de Codex</a> y con el <a href="https://github.com/openai/codex">repositorio oficial del programa</a>. Si hay diferencias, hacé lo que dice la documentación oficial.</p>
+<p>Los requisitos, los comandos de instalación y las condiciones de acceso de Codex se actualizan a menudo. Lo que sigue describe la situación en diciembre de 2026. Antes de instalar, compará los pasos con la <a href="https://learn.chatgpt.com/docs">documentación oficial de Codex</a> y con el <a href="https://github.com/openai/codex">repositorio oficial del programa</a>. Si hay diferencias, hacé lo que dice la documentación oficial.</p>
 </div>
 </div>
 <p>Para las actividades vas a necesitar cuatro cosas.</p>
 <ol type="1">
-<li><p><strong>Una computadora con Windows 11, macOS o Linux.</strong> Los ejemplos del libro usan Windows y PowerShell. OpenAI todavía describe el funcionamiento de Codex en Windows como experimental, lo que quiere decir que puede tener comportamientos que se van corrigiendo en versiones nuevas.</p></li>
+<li><p><strong>Una computadora con Windows 11, macOS o Linux.</strong> Los ejemplos del libro usan Windows y PowerShell. Codex también puede andar en un Windows 10 actualizado, pero OpenAI recomienda Windows 11.</p></li>
 <li><p><strong>Conexión a Internet.</strong> Hace falta durante la instalación y en cada sesión de trabajo.</p></li>
-<li><p><strong>Una cuenta de ChatGPT.</strong> Codex se usa iniciando sesión con esa cuenta.</p></li>
+<li><p><strong>Una cuenta de ChatGPT con acceso a Codex en la terminal.</strong> Codex se usa iniciando sesión con esa cuenta, y no todos los planes lo incluyen.</p></li>
 <li><p><strong>La carpeta <code>practica_archivos</code>.</strong> Si no la tenés, creala con el Explorador de archivos y agregale las carpetas <code>instrucciones</code>, <code>materiales</code> y <code>datos</code>.</p></li>
 </ol>
-<section id="el-acceso-gratuito-tiene-límites" class="level3" data-number="7.4.1">
-<h3 data-number="7.4.1" class="anchored" data-anchor-id="el-acceso-gratuito-tiene-límites"><span class="header-section-number">7.4.1</span> El acceso gratuito tiene límites</h3>
-<p>Mientras escribimos este capítulo, el <a href="https://help.openai.com/en/articles/11369540-using-codex-with-your-chatgpt-plan">centro de ayuda de OpenAI</a> indica que Codex está incluido en los planes de ChatGPT, también en el gratuito. Cada plan tiene un <strong>límite de uso</strong>, que es la cantidad máxima de trabajo que le podés pedir al agente en un período determinado, y el plan gratuito es el que tiene el límite más bajo.</p>
-<p>Las actividades obligatorias del libro están pensadas para hacerse sin pagar. Por eso cada una propone pedidos chicos y acotados, que consumen menos uso que uno amplio y encima son más fáciles de verificar.</p>
+<section id="el-plan-gratuito-no-incluye-la-versión-de-terminal" class="level3" data-number="7.4.1">
+<h3 data-number="7.4.1" class="anchored" data-anchor-id="el-plan-gratuito-no-incluye-la-versión-de-terminal"><span class="header-section-number">7.4.1</span> El plan gratuito no incluye la versión de terminal</h3>
+<p>Mientras escribimos este capítulo, la <a href="https://learn.chatgpt.com/codex/pricing">página de precios de Codex</a> incluye la versión de terminal en los planes de ChatGPT a partir de Plus, que es pago. Los planes Free y Go solo tienen Codex en la aplicación de escritorio, y OpenAI aclara que ese acceso se está habilitando de a poco.</p>
+<p>Además, cada plan tiene un <strong>límite de uso</strong>, que es la cantidad máxima de trabajo que le podés pedir al agente en un período determinado. Por eso el libro propone pedidos chicos y acotados, que consumen menos uso que uno amplio y encima son más fáciles de verificar.</p>
 <div class="callout callout-style-simple callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -739,7 +742,8 @@ Si no tenés acceso a Codex
 </div>
 </div>
 <div class="callout-body-container callout-body">
-<p>Las condiciones de acceso pueden cambiar, o tu cuenta puede llegar al límite. Cada actividad con Codex de esta parte trae una alternativa sin agente, en la que hacés a mano lo que le pedirías al agente y aplicás la misma verificación. Lo central del curso es aprender a especificar, revisar y verificar, y eso se puede practicar igual.</p>
+<p>Las actividades obligatorias del libro se pueden hacer sin pagar. Las que usan Codex traen una alternativa sin agente, marcada como <strong>Sin acceso a Codex</strong>, en la que hacés a mano lo que le pedirías al agente y aplicás la misma verificación. Lo central del curso es aprender a especificar, revisar y verificar, y eso se puede practicar igual.</p>
+<p>En ese caso leé este capítulo sin instalar nada, porque los siguientes usan sus ideas, y hacé la alternativa del desafío. Y antes de contratar un plan, fijate qué incluye hoy, porque estas condiciones cambian seguido.</p>
 </div>
 </div>
 </section>
@@ -802,7 +806,7 @@ Actividad guiada
 </div>
 </div>
 <p>La salida del último paso puede verse así.</p>
-<pre class="text"><code>codex-cli 0.156.1</code></pre>
+<pre class="text"><code>codex-cli 0.180.0</code></pre>
 <p>Seguramente tu número de versión sea otro, porque Codex se actualiza muy seguido. Lo que importa es que PowerShell reconozca el comando <code>codex</code> y muestre una versión.</p>
 <p><code>--version</code> es un parámetro, como <code>-Seconds</code> en el capítulo sobre procesos. Muchos programas de terminal lo aceptan para decir qué versión tenés instalada, y ese dato sirve cuando tenés que comparar tu situación con la documentación o pedir ayuda.</p>
 <div class="tabset-margin-container"></div><div class="panel-tabset">
@@ -853,14 +857,14 @@ Actividad guiada
 <td style="text-align: left;">Iniciar sesión con tu cuenta de ChatGPT.</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Provide your own API key</td>
-<td style="text-align: left;">Usar una clave de acceso con pago por uso.</td>
+<td style="text-align: left;">Sign in another way</td>
+<td style="text-align: left;">Ver otras formas de entrar, como una clave de acceso con pago por uso.</td>
 </tr>
 </tbody>
 </table>
 <p>Elegí <strong>Sign in with ChatGPT</strong>. Te movés entre las opciones con las flechas del teclado y confirmás con Enter.</p>
 <p>Codex va a abrir el navegador. Iniciá sesión con tu cuenta de ChatGPT y autorizá el acceso. Cuando el navegador diga que terminó, volvé a la terminal.</p>
-<p>La opción de la clave de acceso está pensada para otro tipo de uso y cobra según la cantidad de trabajo. Para este curso no la necesitás.</p>
+<p>La clave de acceso, <em>API key</em> en inglés, está pensada para otro tipo de uso y cobra según la cantidad de trabajo. Para este curso no la necesitás.</p>
 </section>
 <section id="confiás-en-esta-carpeta" class="level2" data-number="7.9">
 <h2 data-number="7.9" class="anchored" data-anchor-id="confiás-en-esta-carpeta"><span class="header-section-number">7.9</span> ¿Confiás en esta carpeta?</h2>
@@ -885,12 +889,43 @@ Confiá solo en carpetas que conocés
 <p>Confiar en una carpeta amplía lo que Codex puede hacer en ella. Decile que sí solo a tus carpetas de práctica y a <code>mi-primer-estudio</code>. No confíes en la carpeta de tu usuario, en Descargas ni en carpetas bajadas de fuentes que no conocés.</p>
 </div>
 </div>
+<section id="en-windows-puede-aparecer-un-paso-más" class="level3" data-number="7.9.1">
+<h3 data-number="7.9.1" class="anchored" data-anchor-id="en-windows-puede-aparecer-un-paso-más"><span class="header-section-number">7.9.1</span> En Windows puede aparecer un paso más</h3>
+<p>En Windows, Codex puede pedirte que prepares un <strong>sandbox</strong>, que es un espacio aislado donde ejecuta los comandos para que no toquen el resto de la computadora.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th style="text-align: left;">Opción en pantalla</th>
+<th style="text-align: left;">Significado</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Set up default sandbox</td>
+<td style="text-align: left;">Preparar el espacio aislado recomendado. Windows te va a pedir permisos de administrador.</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Use non-admin sandbox</td>
+<td style="text-align: left;">Usar uno que no necesita esos permisos y protege menos.</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Quit</td>
+<td style="text-align: left;">Salir sin preparar nada.</td>
+</tr>
+</tbody>
+</table>
+<p>Si la computadora es tuya, elegí la primera y aceptá el aviso de Windows. Si usás una de la facultad o del trabajo y no tenés permisos de administrador, elegí la segunda. En los dos casos vas a seguir aprobando cada modificación de archivos.</p>
+</section>
 </section>
 <section id="las-partes-de-la-pantalla" class="level2" data-number="7.10">
 <h2 data-number="7.10" class="anchored" data-anchor-id="las-partes-de-la-pantalla"><span class="header-section-number">7.10</span> Las partes de la pantalla</h2>
 <p>Cuando Codex termina de arrancar, la ventana se ve más o menos así. La apariencia exacta cambia de una versión a otra.</p>
 <pre class="text"><code>╭────────────────────────────────────────────────╮
-│ &gt;_ OpenAI Codex (v0.156.1)                     │
+│ &gt;_ OpenAI Codex (v0.180.0)                     │
 │ model:     ...                                 │
 │ directory: C:\Users\Ana\Documents\practica_... │
 ╰────────────────────────────────────────────────╯
@@ -1242,7 +1277,7 @@ Ver respuestas posibles
 </section>
 <section id="en-síntesis" class="level2" data-number="7.20">
 <h2 data-number="7.20" class="anchored" data-anchor-id="en-síntesis"><span class="header-section-number">7.20</span> En síntesis</h2>
-<p>Codex es un agente de OpenAI que funciona en la terminal. El programa que instalás se comunica con un modelo remoto, así que necesita Internet y una cuenta de ChatGPT.</p>
+<p>Codex es un agente de OpenAI que funciona en la terminal. El programa que instalás se comunica con un modelo remoto, así que necesita Internet y una cuenta de ChatGPT con un plan que lo incluya.</p>
 <p>El comando de instalación descarga y ejecuta un script oficial. Antes de ejecutarlo conviene entender cada parte y revisar la dirección, y después <code>codex --version</code> nos confirma que quedó instalado.</p>
 <p>Codex trabaja sobre la carpeta desde la que lo abrimos, que comprobamos antes con <code>Get-Location</code> y <code>dir</code>. Cuando pregunta <em>Trust this folder?</em>, leemos la ruta antes de responder.</p>
 <p>Los comandos con barra configuran la sesión. <code>/status</code> muestra la carpeta y los permisos, <code>/permissions</code> nos deja elegir <strong>Read Only</strong>, que pide aprobación antes de modificar archivos, y <code>/exit</code> cierra Codex.</p>
