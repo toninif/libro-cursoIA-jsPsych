@@ -44,9 +44,9 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-0840d38038a012555ded72f5a6d3d77f.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-f6e8a0d711c9a74e987fbe71cdfda557.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/bootstrap/bootstrap-dark-ae432b2af83b2310ef8e19d029320499.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="../site_libs/bootstrap/bootstrap-f6e8a0d711c9a74e987fbe71cdfda557.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-bc7b4ab309a1c70366189b440d41b8d3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-dark-b5dc1fe6af1e56b32b37b580f6e47fe4.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="../site_libs/bootstrap/bootstrap-bc7b4ab309a1c70366189b440d41b8d3.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -796,11 +796,11 @@ Tabla&nbsp;28.2: Calendario orientativo del proyecto
 <p>Usar un agente para construir un estudio es legítimo. Esconder cómo se usó, no. Cada vez más revistas y cátedras piden declarar el uso de herramientas de IA, y en tu proyecto esa declaración además te sirve para aprender, porque muestra que sabés qué hizo el agente y qué verificaste vos.</p>
 <p>La sección “Uso de agentes de IA” del README tendría que responder estas preguntas.</p>
 <ol type="1">
-<li><p>¿Qué agente usaste y para qué tareas?</p></li>
+<li><p>¿Qué agente o chat usaste y para qué tareas?</p></li>
 <li><p>¿Qué decidiste vos antes de cada pedido? Por ejemplo, la elección de las escalas, los textos exactos y las reglas condicionales.</p></li>
 <li><p>¿Qué verificaste después de cada cambio, y cómo?</p></li>
 <li><p>¿Hubo propuestas del agente que rechazaste o corregiste? ¿Por qué?</p></li>
-<li><p>¿Hubo tareas que hiciste sin agente? ¿Por qué?</p></li>
+<li><p>¿Hubo tareas que hiciste sin ayuda de IA? ¿Por qué?</p></li>
 </ol>
 <p>No hace falta listar cada pedido. Alcanza con describir los tipos de tareas, con uno o dos ejemplos concretos de pedidos y de verificaciones.</p>
 <div class="callout callout-style-simple callout-warning callout-titled">
@@ -902,7 +902,8 @@ No evalúes las decisiones metodológicas. No modifiques ningún archivo.</code>
 <p>Comprobá cada hallazgo por tu cuenta y corregí lo que haga falta con pedidos acotados.</p>
 </div>
 </div>
-<p><strong>Sin acceso a Codex.</strong> Respondé vos las seis preguntas comparando los archivos en el editor.</p>
+<p><strong>Sin Codex, en un chat.</strong> Pegá <code>experiment.js</code>, <code>diccionario.md</code>, <code>diseno.md</code> y la salida de <code>dir</code> debajo del pedido, y comprobá cada hallazgo.</p>
+<p><strong>Sin Codex, a mano.</strong> Respondé vos las seis preguntas comparando los archivos en el editor.</p>
 <div class="callout callout-style-simple callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -972,7 +973,7 @@ Ver respuestas posibles
 <li><p>Consentimiento informado, cuestionario sociodemográfico, una o más escalas elegidas según la pregunta de investigación y una pantalla de cierre con explicación del estudio.</p></li>
 <li><p><code>index.html</code>, <code>experiment.js</code>, <code>styles.css</code>, <code>diseno.md</code>, <code>diccionario.md</code>, <code>AGENTS.md</code> y <code>README.md</code>, sin archivos de datos.</p></li>
 <li><p>Título y dirección, pregunta, instrumentos, procedimiento, datos, verificación, pilotaje, uso de agentes de IA, registro de cambios y limitaciones.</p></li>
-<li><p>Qué agente se usó y para qué, qué decisiones se tomaron antes de cada pedido, qué se verificó y cómo, qué propuestas se rechazaron o corrigieron y qué tareas se hicieron sin agente.</p></li>
+<li><p>Qué agente o chat se usó y para qué, qué decisiones se tomaron antes de cada pedido, qué se verificó y cómo, qué propuestas se rechazaron o corrigieron y qué tareas se hicieron sin ayuda de IA.</p></li>
 <li><p>Porque el proyecto evalúa la calidad de las decisiones y de su verificación, no la sofisticación del código.</p></li>
 <li><p>Se comparan las escalas con la publicación original, se ejecuta el plan de pruebas desde la dirección publicada, se revisa que los datos lleguen, se lee el README como otra persona y se pide una revisión externa.</p></li>
 </ol>
