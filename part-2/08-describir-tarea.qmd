@@ -320,7 +320,9 @@ Seguramente la respuesta traiga varias propuestas. El agente puede sugerir agreg
 
 Fijate que cada propuesta responde a una pregunta que tu pedido no contestaba. Esa es justamente la información que tendría que aportar un pedido completo.
 
-**Sin acceso a Codex.** Escribí vos tres cambios distintos que alguien podría hacer a partir de “Mejorá el README”, y explicá por qué los tres cumplen el pedido al pie de la letra.
+**Sin Codex, en un chat.** Pegá tu `README.md` debajo del pedido y hacé el paso 5 con la respuesta.
+
+**Sin Codex, a mano.** Escribí vos tres cambios distintos que alguien podría hacer a partir de “Mejorá el README”, y explicá por qué los tres cumplen el pedido al pie de la letra.
 
 ## Con Codex, un pedido completo
 
@@ -359,7 +361,9 @@ Antes de aprobar, revisá la propuesta.
 Si todo coincide, aprobá con **Yes, proceed**.
 :::
 
-**Sin acceso a Codex.** Abrí `README.md` con el Bloc de notas, agregá la sección al final y guardá. Después hacé la misma verificación.
+**Sin Codex, en un chat.** Pegá tu `README.md` debajo del pedido. Revisá la sección que te devuelve, copiala al final del archivo y guardá. Después hacé la misma verificación.
+
+**Sin Codex, a mano.** Abrí `README.md` con el Bloc de notas, agregá la sección al final y guardá. Después hacé la misma verificación.
 
 ## Qué hizo el agente
 

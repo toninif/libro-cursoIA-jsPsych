@@ -85,7 +85,7 @@ Caso límite
 : Caso de prueba ubicado justo en el borde de una regla, como los valores 18 y 80 en un rango de 18 a 80. Ver [capítulo 13](../part-3/13-preguntas-formularios.qmd).
 
 Chatbot
-: Programa que conversa mediante mensajes. Produce respuestas, pero no actúa sobre tus archivos. Ver [capítulo 6](../part-2/06-chatbot-agente.qmd).
+: Programa que conversa mediante mensajes. Produce respuestas, pero no actúa sobre tus archivos. Ver [capítulo 6](../part-2/06-chatbot-agente.qmd) y [capítulo 7](../part-2/07-codex-terminal.qmd).
 
 Checkpoint
 : Copia del proyecto guardada en un momento concreto del recorrido. Funciona de manera independiente y permite comparar o recuperar el trabajo. Ver [capítulo 5](../part-1/05-proyecto.qmd).

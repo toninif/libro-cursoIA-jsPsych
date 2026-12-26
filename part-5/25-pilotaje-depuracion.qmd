@@ -190,7 +190,9 @@ No modifiques archivos todavía: explicá cuál puede ser la causa.
 4. Después de la corrección, repetí el caso 4 y el plan de pruebas completo.
 :::
 
-**Sin acceso a Codex.** Aplicá vos el método. Una pista, compará el texto de la condición con el texto exacto de la opción en la pregunta de recursos.
+**Sin Codex, en un chat.** Pegá el `experiment.js` de la copia debajo de la descripción del problema. Leé la explicación y comprobala en el código antes de corregir.
+
+**Sin Codex, a mano.** Aplicá vos el método. Una pista, compará el texto de la condición con el texto exacto de la opción en la pregunta de recursos.
 
 ## Qué hizo el agente
 

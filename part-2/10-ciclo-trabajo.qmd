@@ -267,7 +267,9 @@ Explicá para qué sirve cada línea que no está dentro de <body>. No modifique
 
 Estas líneas de estructura no son excedentes en el sentido del capítulo anterior. No agregan contenido ni cambian decisiones del estudio, son lo que el navegador necesita para interpretar el archivo. Distinguir una línea de estructura de un cambio de contenido también es parte de la revisión.
 
-**Sin acceso a Codex.** Abrí el Bloc de notas, copiá el ejemplo anterior y guardalo como `bienvenida.html` dentro de `practica_archivos`. Fijate que el nombre no termine en `.txt`.
+**Sin Codex, en un chat.** Este pedido no necesita que pegues ningún archivo. Cuando el plan coincida, pedí el contenido completo en un bloque de código, revisalo y guardalo como `bienvenida.html` dentro de `practica_archivos`. Fijate que el nombre no termine en `.txt`.
+
+**Sin Codex, a mano.** Abrí el Bloc de notas, copiá el ejemplo anterior y guardalo como `bienvenida.html` dentro de `practica_archivos`. Fijate que el nombre no termine en `.txt`.
 
 ### Paso 5. Ejecutar
 
@@ -336,7 +338,9 @@ El paso 4 hace falta porque el navegador muestra la versión del archivo que ley
 
 Fijate que la corrección recorrió de nuevo el ciclo, en versión corta. Hubo una decisión, un pedido acotado, una propuesta revisada, una ejecución y una verificación.
 
-**Sin acceso a Codex.** Hacé el reemplazo con el Bloc de notas, guardá el archivo y recargá la página.
+**Sin Codex, en un chat.** Pegá `bienvenida.html` debajo del pedido. Revisá la línea que te devuelve, reemplazala en el archivo, guardá y recargá la página.
+
+**Sin Codex, a mano.** Hacé el reemplazo con el Bloc de notas, guardá el archivo y recargá la página.
 
 ### Paso 8. Documentar
 
@@ -366,7 +370,7 @@ Revisá la propuesta y aprobala si coincide. Después verificá el archivo con `
 
 El contenido del registro lo escribiste vos, y el agente solo creó el archivo. Esa división respeta la regla del curso, porque el registro documenta decisiones y verificaciones que solo el investigador puede afirmar.
 
-**Sin acceso a Codex.** Creá `registro.md` con el Bloc de notas y copiá el mismo contenido.
+**Sin Codex, a mano.** Creá `registro.md` con el Bloc de notas y copiá el mismo contenido.
 
 ## Qué hizo el agente
 
@@ -497,6 +501,8 @@ Aplicá el ciclo completo a `mi-primer-estudio`. El objetivo es sumar al README 
 
 6. **Documentá.** Agregá al registro una entrada para este mismo cambio, a mano o con un pedido nuevo.
 
-**Sin acceso a Codex.** Hacé los pasos 1, 2, 5 y 6, y en lugar del paso 3 agregá la sección con el Bloc de notas.
+**Sin Codex, en un chat.** En el paso 3, pegá `README.md` debajo del pedido. En el paso 4, revisá la respuesta antes de copiarla a tu archivo.
+
+**Sin Codex, a mano.** Hacé los pasos 1, 2, 5 y 6, y en lugar del paso 3 agregá la sección con el Bloc de notas.
 
 En la Parte III vamos a usar este ciclo para construir tu primer estudio. Partimos de algo que ya conocés, Google Forms, para analizar qué hace realmente un formulario y cómo reproducirlo con jsPsych.

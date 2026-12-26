@@ -182,7 +182,7 @@ No modifiques ningún otro archivo.
 3. Revisá la propuesta y aprobala si coincide.
 :::
 
-**Sin acceso a Codex.** Creá el archivo con el editor.
+**Sin Codex, a mano.** Creá el archivo con el editor.
 
 Ahora completá vos cada sección. Para la de instrumentos, usá una tabla con constructo, instrumento, cantidad de ítems, opciones de respuesta, puntuación y referencia. Para el procedimiento, escribí la secuencia de pantallas, con las reglas condicionales incluidas.
 

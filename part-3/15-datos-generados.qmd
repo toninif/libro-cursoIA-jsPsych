@@ -206,7 +206,9 @@ Antes de modificar archivos, explicá qué cambios vas a hacer y esperá mi apro
 4. Revisá el plan y la propuesta. Fijate que la línea `displayData` se borre y que la línea `localSave` la reemplace.
 :::
 
-**Sin acceso a Codex.** Hacé los cambios con el editor a partir de los fragmentos de este capítulo. El checkpoint `04-escalas` tiene la versión completa de `experiment.js`.
+**Sin Codex, en un chat.** Pegá `experiment.js` debajo de cada pedido. Como el primero toca nueve ensayos, acá conviene pedir el archivo completo y compararlo con tu copia de respaldo usando `Compare-Object`.
+
+**Sin Codex, a mano.** Hacé los cambios con el editor a partir de los fragmentos de este capítulo. El checkpoint `04-escalas` tiene la versión completa de `experiment.js`.
 
 ## Qué hizo el agente
 

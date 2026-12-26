@@ -274,7 +274,9 @@ Antes de modificar archivos, explicá qué cambios vas a hacer y esperá mi apro
 En cada propuesta, compará el código con los fragmentos de este capítulo. El agente puede escribir la condición de otra manera y llegar al mismo resultado. Si no entendés una forma distinta, pedí una explicación antes de aprobar.
 :::
 
-**Sin acceso a Codex.** Hacé los cambios con el editor a partir de los fragmentos de este capítulo. El checkpoint `06-encuesta-ampliada` tiene la versión completa.
+**Sin Codex, en un chat.** Hacé los tres pedidos por separado y pegá en cada uno la versión que acabás de guardar de `experiment.js`.
+
+**Sin Codex, a mano.** Hacé los cambios con el editor a partir de los fragmentos de este capítulo. El checkpoint `06-encuesta-ampliada` tiene la versión completa.
 
 ## Qué hizo el agente
 

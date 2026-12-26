@@ -117,7 +117,7 @@ Usar un agente para construir un estudio es legítimo. Esconder cómo se usó, n
 
 La sección “Uso de agentes de IA” del README tendría que responder estas preguntas.
 
-1. ¿Qué agente usaste y para qué tareas?
+1. ¿Qué agente o chat usaste y para qué tareas?
 
 2. ¿Qué decidiste vos antes de cada pedido? Por ejemplo, la elección de las escalas, los textos exactos y las reglas condicionales.
 
@@ -125,7 +125,7 @@ La sección “Uso de agentes de IA” del README tendría que responder estas p
 
 4. ¿Hubo propuestas del agente que rechazaste o corregiste? ¿Por qué?
 
-5. ¿Hubo tareas que hiciste sin agente? ¿Por qué?
+5. ¿Hubo tareas que hiciste sin ayuda de IA? ¿Por qué?
 
 No hace falta listar cada pedido. Alcanza con describir los tipos de tareas, con uno o dos ejemplos concretos de pedidos y de verificaciones.
 
@@ -177,7 +177,9 @@ No evalúes las decisiones metodológicas. No modifiques ningún archivo.
 Comprobá cada hallazgo por tu cuenta y corregí lo que haga falta con pedidos acotados.
 :::
 
-**Sin acceso a Codex.** Respondé vos las seis preguntas comparando los archivos en el editor.
+**Sin Codex, en un chat.** Pegá `experiment.js`, `diccionario.md`, `diseno.md` y la salida de `dir` debajo del pedido, y comprobá cada hallazgo.
+
+**Sin Codex, a mano.** Respondé vos las seis preguntas comparando los archivos en el editor.
 
 ::: {.callout-note}
 ## Actividad guiada
@@ -250,7 +252,7 @@ Respondé cada pregunta con una oración completa.
 
 3. Título y dirección, pregunta, instrumentos, procedimiento, datos, verificación, pilotaje, uso de agentes de IA, registro de cambios y limitaciones.
 
-4. Qué agente se usó y para qué, qué decisiones se tomaron antes de cada pedido, qué se verificó y cómo, qué propuestas se rechazaron o corrigieron y qué tareas se hicieron sin agente.
+4. Qué agente o chat se usó y para qué, qué decisiones se tomaron antes de cada pedido, qué se verificó y cómo, qué propuestas se rechazaron o corrigieron y qué tareas se hicieron sin ayuda de IA.
 
 5. Porque el proyecto evalúa la calidad de las decisiones y de su verificación, no la sofisticación del código.
 

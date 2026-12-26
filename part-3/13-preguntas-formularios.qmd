@@ -194,7 +194,9 @@ Antes de modificar archivos, explicá qué cambios vas a hacer y esperá mi apro
 4. Revisá el plan y cada propuesta de cambio. En `experiment.js`, buscá los cinco atributos del campo y comparalos con la tabla de atributos de este capítulo.
 :::
 
-**Sin acceso a Codex.** Agregá la línea del plugin a `index.html` y reemplazá la definición de `pregunta_edad` por el fragmento de la sección anterior.
+**Sin Codex, en un chat.** Pegá `index.html` y `experiment.js` debajo del pedido. Revisá el ensayo que te devuelve y usalo para reemplazar la definición de `pregunta_edad`.
+
+**Sin Codex, a mano.** Agregá la línea del plugin a `index.html` y reemplazá la definición de `pregunta_edad` por el fragmento de la sección anterior.
 
 ## Casos de prueba
 
@@ -268,7 +270,9 @@ No modifiques ninguna otra parte de los archivos.
 ```
 :::
 
-**Sin acceso a Codex.** Copiá las definiciones desde `proyectos\03-formulario\experiment.js` y la línea del plugin desde `proyectos\03-formulario\index.html`. Después agregá los nombres a la línea de tiempo.
+**Sin Codex, en un chat.** En el primer pedido pegá `experiment.js`, y en el segundo pegá también `index.html`. Pegá siempre la versión que acabás de guardar, porque el chat no ve los cambios que hiciste en tus archivos.
+
+**Sin Codex, a mano.** Copiá las definiciones desde `proyectos\03-formulario\experiment.js` y la línea del plugin desde `proyectos\03-formulario\index.html`. Después agregá los nombres a la línea de tiempo.
 
 ## Completar el cuestionario
 
