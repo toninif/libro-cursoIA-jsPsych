@@ -172,7 +172,7 @@ Acá se mezclan varias tareas. Si algo sale mal, cuesta saber qué parte lo caus
 
 En el capítulo sobre programas y errores vimos que conviene corregir una cosa por vez, y con los pedidos pasa lo mismo. Una tarea por pedido te deja revisar cada cambio y relacionarlo con su resultado.
 
-Los pedidos chicos tienen otra ventaja, que es que gastan menos del límite de uso de tu cuenta. Así podés hacer las actividades del curso sin un plan pago.
+Los pedidos chicos tienen otra ventaja, que es que gastan menos del límite de uso de tu cuenta. Así te alcanza para más actividades del curso.
 
 ## Pedir un plan
 

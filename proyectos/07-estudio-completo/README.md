@@ -62,4 +62,4 @@ Además, revisá el texto del consentimiento y del cierre para que describan tu 
 - [ ] Completar el estudio una vez desde la dirección publicada, en computadora y en celular.
 - [ ] Comprobar que el archivo llegó a Google Drive o Zenodo y que coincide con el diccionario.
 - [ ] Registrar en este README la dirección publicada y la fecha.
-- [ ] Al terminar la recolección, desactivar "Accept new data".
+- [ ] Al terminar la recolección, desactivar "Accept new data". Si el destino es Zenodo, usar "Finalize", que no se puede deshacer.

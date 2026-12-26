@@ -161,7 +161,7 @@ Para practicar el método sin arriesgar tu proyecto, vas a trabajar sobre una co
 
 4. Guardá el archivo y cerrá el editor. De acá en adelante, hacé de cuenta que no sabés qué cambió.
 
-5. Ejecutá el caso D del plan de pruebas, completando el estudio con “Herramientas de IA” elegida, y anotá qué pasa.
+5. Ejecutá el caso 4 del plan de pruebas, completando el estudio con “Herramientas de IA” elegida, y anotá qué pasa.
 :::
 
 La pregunta de seguimiento no aparece y la consola no muestra ningún error. El programa funciona, pero la regla nunca se cumple. Es el tipo de error más difícil de encontrar, justamente porque no da ningún aviso.
@@ -187,7 +187,7 @@ No modifiques archivos todavía: explicá cuál puede ser la causa.
 
 3. Leé la explicación. Si coincide con lo que ves en el código, pedí la corrección con un pedido acotado. Si no coincide, pedile que revise otra posibilidad.
 
-4. Después de la corrección, repetí el caso D y el plan de pruebas completo.
+4. Después de la corrección, repetí el caso 4 y el plan de pruebas completo.
 :::
 
 **Sin acceso a Codex.** Aplicá vos el método. Una pista, compará el texto de la condición con el texto exacto de la opción en la pregunta de recursos.

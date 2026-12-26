@@ -148,7 +148,7 @@ Las direcciones que empiezan con `https://unpkg.com/` apuntan a **unpkg**, un se
 ::: {.callout-important}
 ## La versión es parte de la dirección
 
-Cada dirección termina con un número de versión, como `jspsych@8.3.0`, que fija exactamente qué versión se descarga. Si no tuviera versión, el servicio entregaría siempre la más nueva, y una actualización podría cambiar el comportamiento del estudio en plena recolección. Fijar la versión es una decisión técnica que protege la reproducibilidad, porque el estudio que probaste es el mismo que van a completar las personas participantes.
+Cada dirección incluye un número de versión, como `jspsych@8.3.0`, que fija exactamente qué versión se descarga. Si no tuviera versión, el servicio entregaría siempre la más nueva, y una actualización podría cambiar el comportamiento del estudio en plena recolección. Fijar la versión es una decisión técnica que protege la reproducibilidad, porque el estudio que probaste es el mismo que van a completar las personas participantes.
 :::
 
 ### `experiment.js`, el estudio
@@ -312,8 +312,8 @@ La de `experiment.js` debería incluir la definición de `pregunta_edad` y un re
 ```text
 experiment.js
     ...
-    25 - jsPsych.run([bienvenida, cierre]);
-    25 + jsPsych.run([bienvenida, pregunta_edad, cierre]);
+    19 - jsPsych.run([bienvenida, cierre]);
+    27 + jsPsych.run([bienvenida, pregunta_edad, cierre]);
 ```
 
 Los números de línea de tu propuesta pueden ser otros, lo que importa es el contenido. El primer cambio carga el plugin, el segundo define el ensayo y el tercero lo suma a la línea de tiempo. Sin el primero, el navegador no sabría qué es `jsPsychSurveyText`. Sin el tercero, la pregunta estaría en el archivo pero nunca aparecería en pantalla.

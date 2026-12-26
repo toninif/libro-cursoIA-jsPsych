@@ -443,7 +443,7 @@ Respondé cada pregunta con una oración completa.
 <details>
 <summary>Ver respuestas posibles</summary>
 
-1. Informan el informe del agente, la propuesta de cambio y el estado de los archivos.
+1. Son el informe del agente, la propuesta de cambio y el estado de los archivos.
 
 2. El informe es un resumen redactado por el modelo, que puede omitir o describir mal algún cambio.
 

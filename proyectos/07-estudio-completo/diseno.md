@@ -46,10 +46,10 @@ REEMPLAZAR: en el proyecto final, cada fila debe describir una escala elegida po
 
 ## Aspectos éticos
 
-- El consentimiento informa el propósito, la duración, el carácter voluntario y anónimo, el destino de los datos y un contacto.
+- El consentimiento informa el propósito, la duración, el carácter voluntario, qué datos no se piden, el registro técnico de direcciones IP, el destino de los datos y un contacto.
 - Si la persona no acepta, solo se registra esa decisión.
 - Si la persona cierra la ventana antes de terminar, no se guarda ninguna respuesta.
-- El estudio no registra nombres, correos ni otros datos que permitan identificar a las personas.
+- El estudio no pide nombres, correos ni otros datos de contacto. DataPipe y GitHub Pages funcionan sobre servicios que registran direcciones IP, a las que el equipo no accede.
 
 ## Guardado y publicación de los datos
 

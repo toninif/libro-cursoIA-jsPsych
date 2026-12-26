@@ -177,6 +177,8 @@ No evalúes las decisiones metodológicas. No modifiques ningún archivo.
 Comprobá cada hallazgo por tu cuenta y corregí lo que haga falta con pedidos acotados.
 :::
 
+**Sin acceso a Codex.** Respondé vos las seis preguntas comparando los archivos en el editor.
+
 ::: {.callout-note}
 ## Actividad guiada
 

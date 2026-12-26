@@ -1,8 +1,8 @@
 /* Apariencia del estudio. Estos estilos cambian cómo se ve el estudio, no su procedimiento. */
 
-/* Texto más grande y con más espacio entre líneas, para facilitar la lectura */
-body {
-  font-size: 18px;
+/* Texto más grande, para facilitar la lectura */
+.jspsych-display-element {
+  font-size: 20px;
   line-height: 1.5;
 }
 

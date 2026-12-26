@@ -221,6 +221,14 @@ El número `01` marca la posición en la secuencia y la palabra `inicial` descri
 
 Con los checkpoints podés comparar tu trabajo con una versión de referencia, y también seguir adelante si una versión posterior deja de funcionar. Para recuperarte, copiás una etapa conocida y trabajás sobre esa copia.
 
+Los checkpoints vienen en la carpeta `proyectos`, dentro de un archivo comprimido con todos los materiales del libro.
+
+1. [Descargá los materiales del libro](https://github.com/toninif/libro-cursoIA-jsPsych/archive/refs/heads/main.zip).
+
+2. Hacé clic derecho sobre el archivo descargado y elegí **Extraer todo**.
+
+3. Abrí la carpeta extraída y copiá `proyectos` a un lugar que recuerdes, fuera de `mi-primer-estudio`. El resto son los archivos con los que se arma el libro, y no los necesitás.
+
 La versión de referencia no se toca durante las actividades. Tu trabajo de todos los días va dentro de `mi-primer-estudio`.
 
 ::: {.callout-tip}
@@ -313,7 +321,7 @@ Responder las tres da mucha más evidencia que mirar solo el nombre de la carpet
 
 El libro trae una versión de referencia en `proyectos\01-inicial`, con el estado esperado al terminar este capítulo.
 
-Si tenés los archivos del curso, abrí ese checkpoint y compará su estructura con `mi-primer-estudio`. Si personalizaste el propósito, la redacción puede cambiar un poco, pero la estructura tiene que ser la misma, con un `README.md` dentro de la carpeta principal.
+Abrí ese checkpoint, que está en la carpeta `proyectos` que descargaste, y compará su estructura con `mi-primer-estudio`. Si personalizaste el propósito, la redacción puede cambiar un poco, pero la estructura tiene que ser la misma, con un `README.md` dentro de la carpeta principal.
 
 Guardá `01-inicial` como referencia. Si una actividad futura rompe tu proyecto, copiá el checkpoint en otro lugar, ponele un nombre nuevo y repetí solo los cambios que ya entendés.
 

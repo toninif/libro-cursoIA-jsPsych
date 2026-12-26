@@ -52,8 +52,8 @@ const consentimiento = {
   stimulus:
     "<h2>Consentimiento informado</h2>" +
     "<p>Este estudio forma parte de una actividad de aprendizaje. Vas a responder preguntas sobre tus datos generales y tus hábitos de estudio.</p>" +
-    "<p>La participación dura aproximadamente 5 minutos. Es voluntaria y anónima. Podés abandonar el estudio en cualquier momento cerrando esta ventana. Si la cerrás antes de terminar, no se guarda ninguna de tus respuestas.</p>" +
-    "<p>Tus respuestas se guardan al final del estudio, sin datos que permitan identificarte, en un espacio de almacenamiento del equipo de investigación. Si elegís no participar, solo queda registrado que no aceptaste.</p>" +
+    "<p>La participación dura aproximadamente 5 minutos. Es voluntaria y no te pedimos tu nombre ni datos de contacto. Podés abandonar el estudio en cualquier momento cerrando esta ventana. Si la cerrás antes de terminar, no se guarda ninguna de tus respuestas.</p>" +
+    "<p>Tus respuestas se guardan al final del estudio, en un espacio de almacenamiento del equipo de investigación. Los servicios que usamos para mostrar el estudio y recibir las respuestas pueden registrar tu dirección IP. El equipo no recibe ese dato. Si elegís no participar, solo queda registrado que no aceptaste.</p>" +
     "<p>Si tenés preguntas, podés escribir a [COMPLETAR: correo de contacto].</p>" +
     "<p>Indicá si aceptás participar.</p>",
   choices: ["Acepto participar", "No acepto"],

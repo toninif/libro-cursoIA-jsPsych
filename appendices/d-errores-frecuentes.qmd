@@ -116,6 +116,15 @@ Ver el [capítulo 7](../part-2/07-codex-terminal.qmd).
 
 Ver el [capítulo 24](../part-5/24-construccion-estudio.qmd).
 
+### Codex no acepta tu cuenta de ChatGPT
+
+- **Qué se observa.** Después de iniciar sesión, Codex avisa que tu plan no lo incluye o no te deja mandar pedidos.
+- **Qué significa.** En diciembre de 2026, el plan gratuito de ChatGPT no incluye Codex en la terminal.
+- **Qué comprobar primero.** Qué plan tiene tu cuenta y qué incluye hoy, en la página de precios de Codex.
+- **Cómo saber si se corrigió.** Codex responde a un pedido chico. Si tu plan no lo incluye, seguí con las alternativas marcadas como “Sin acceso a Codex”.
+
+Ver el [capítulo 7](../part-2/07-codex-terminal.qmd).
+
 ### Codex alcanzó el límite de uso
 
 - **Qué se observa.** Un mensaje que indica que se alcanzó el límite.
@@ -148,7 +157,7 @@ Ver el [capítulo 12](../part-3/12-primer-jspsych.qmd).
 ### La consola dice que `initJsPsych` no está definido
 
 - **Qué se observa.** El mensaje `initJsPsych is not defined`.
-- **Qué significa.** JsPsych no se descargó.
+- **Qué significa.** La biblioteca jsPsych no se descargó.
 - **Qué comprobar primero.** La conexión a Internet y la dirección de la primera etiqueta `<script>` de `index.html`.
 - **Cómo saber si se corrigió.** El mensaje desaparece al recargar.
 
@@ -271,7 +280,7 @@ Ver el [capítulo 27](../part-5/27-publicacion.qmd).
 ### El estudio funciona en tu computadora, pero no publicado
 
 - **Qué se observa.** La página publicada queda en blanco o sin estilos.
-- **Qué significa.** Un archivo no se subió, o su nombre difiere en mayúsculas y minúsculas del que usa `index.html`. GitHub Pages distingue mayúsculas; Windows no.
+- **Qué significa.** Un archivo no se subió, o su nombre difiere en mayúsculas y minúsculas del que usa `index.html`. GitHub Pages distingue mayúsculas y Windows no.
 - **Qué comprobar primero.** La consola con `F12`, que indica qué archivo no encontró, y los nombres de archivo en el repositorio.
 - **Cómo saber si se corrigió.** La consola no muestra errores en la dirección publicada.
 

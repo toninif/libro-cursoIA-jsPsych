@@ -21,7 +21,7 @@ Al terminar este capítulo vas a poder
 
 Pensá en la última vez que completaste un formulario, por ejemplo uno sobre hábitos de estudio. Escribiste tu edad, marcaste cada cuánto estudiás y apretaste **Enviar**. La pantalla cambió, apareció un mensaje de confirmación y tus respuestas quedaron guardadas en algún lado.
 
-En esos pocos segundos la computadora hizo bastantes cosas. Recibió lo que tipeaste y lo que clickeaste, mostró preguntas, revisó algunas respuestas, mandó la información y la guardó para que alguien pudiera analizarla después.
+En esos pocos segundos la computadora hizo bastantes cosas. Recibió lo que tipeaste y lo que cliqueaste, mostró preguntas, revisó algunas respuestas, mandó la información y la guardó para que alguien pudiera analizarla después.
 
 Google Forms esconde casi todo ese trabajo, y para quien arma un formulario eso es cómodo. Pero cuando investigamos necesitamos entender qué decisiones está tomando la plataforma por nosotros. En este capítulo armamos un modelo sencillo para describir esas operaciones, y lo vamos a usar durante todo el libro.
 
@@ -39,7 +39,7 @@ Buena parte de lo que hace una computadora se puede describir con cuatro accione
 entrada → procesamiento → salida → almacenamiento
 ```
 
-La **entrada** es la información que recibe la computadora. Una tecla, un click, una respuesta escrita o una imagen de la cámara son entradas.
+La **entrada** es la información que recibe la computadora. Una tecla, un clic, una respuesta escrita o una imagen de la cámara son entradas.
 
 El **procesamiento** ocurre cuando la computadora le aplica instrucciones a esa información. Una calculadora procesa los números y la operación que elegiste. Un formulario procesa una respuesta para ver si cumple una regla.
 
@@ -135,7 +135,7 @@ En el capítulo sobre programas y errores vamos a mirar este proceso más de cer
 
 Un **navegador** es un programa para entrar a sitios y aplicaciones web. Chrome, Firefox, Edge y Safari son navegadores.
 
-El navegador recibe archivos e instrucciones y con eso arma la página que ves. También registra los clicks, las teclas y otras acciones, y la página puede cambiar mientras la usás.
+El navegador recibe archivos e instrucciones y con eso arma la página que ves. También registra los clics, las teclas y otras acciones, y la página puede cambiar mientras la usás.
 
 Cuando completás un formulario, el navegador muestra las preguntas y recoge tus respuestas. Lo que pasa después lo decide el programa del formulario. Puede exigir una respuesta, mostrar otra pregunta o preparar los datos para guardarlos.
 
